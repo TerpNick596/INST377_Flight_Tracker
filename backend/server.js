@@ -153,7 +153,12 @@ app.post("/api/feedback", async (req, res) => {
     });
 });
 
-// Start the server
-app.listen(3000, () => {
-    console.log("Server running on port 3000");
-});
+// Export Express app for Vercel
+module.exports = app;
+
+// Start local server
+if (require.main === module) {
+    app.listen(3000, () => {
+        console.log("Server running on port 3000");
+    });
+}
