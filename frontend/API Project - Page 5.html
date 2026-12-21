@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FlightTrack Home Page</title>
+        <link rel="stylesheet" href="API Project CSS.css">
+    </head>
+
+    <body>
+        <nav>
+            <ul>
+                <li><a><strong>FlightTrack</strong></a></li>
+                <li><a href="API Project - Page 1.html">Home</a></li>
+                <li><a href="API Project - Page 2.html">About</a></li>
+                <li><a href="API Project - Page 3.html">Flight Search</a></li>
+                <li><a href="API Project - Page 4.html">Route Finder</a></li>
+                <li><a href="API Project - Page 5.html">Help</a></li>
+            </ul>
+        </nav>
+
+        <form id="form-background" name="submission-form">
+
+            <label for="name"><strong>Name:</strong></label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                placeholder="John Doe"
+            >
+
+            <label for="date"><strong>Date:</strong></label>
+            <input
+                type="date"
+                id="date"
+                name="date"
+                required
+            >
+
+            <label for="message">
+                <strong>Please leave a comment or question here:</strong>
+            </label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="4"
+                cols="50"
+                placeholder="Type here..."
+                required
+            ></textarea>
+
+            <input type="submit" class="submit-btn">
+
+        </form>
+
+        <div class="HeaderImage">
+            <img
+                src="https://media.wired.com/photos/6765adb761477b5c6d28fb37/3:2/w_2560%2Cc_limit/Science_plane_GettyImages-1150010954.jpg"
+                alt="Background image"
+            >
+        </div>
+
+        <script src="feedback.js"></script>
+
+    </body>
+</html>
