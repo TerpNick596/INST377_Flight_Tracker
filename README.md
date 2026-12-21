@@ -8,6 +8,8 @@ With this file you can:
 - View route reliability between two destinations
 - Type in feedback and information using a "Help" page.
 
+To access the full sight, use this link: https://flighttracker-iyjn-doxxbq5px-flight-track2.vercel.app/
+
 ## Flight Developer Manual
 [Click here to view the Developer Manual](#developer-manual)
 
