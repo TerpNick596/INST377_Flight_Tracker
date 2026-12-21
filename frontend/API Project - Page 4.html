@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FlightTrack Route Finder</title>
+        <link rel="stylesheet" href="API Project CSS.css">
+    </head>
+
+    <body>
+        <nav>
+            <ul>
+                <li><a><strong>FlightTrack</strong></a></li>
+                <li><a href="API Project - Page 1.html">Home</a></li>
+                <li><a href="API Project - Page 2.html">About</a></li>
+                <li><a href="API Project - Page 3.html">Flight Search</a></li>
+                <li><a href="API Project - Page 4.html">Route Finder</a></li>
+                <li><a href="API Project - Page 5.html">Help</a></li>
+            </ul>
+        </nav>
+
+        <div class="Search-Bar">
+            <h2>Route Reliability Finder</h2>
+            <h3>Compare flight reliability between airports!</h3>
+
+            <form id="reliability-form">
+
+                <label for="departure">Departure Airport:</label>
+                <input
+                    type="text"
+                    id="departure"
+                    placeholder="Example: BWI"
+                    required
+                >
+
+                <label for="arrival">Arrival Airport:</label>
+                <input
+                    type="text"
+                    id="arrival"
+                    placeholder="Example: DTW"
+                    required
+                >
+
+                <input type="submit" value="Find Route Reliability" class="submit-btn">
+
+            </form>
+        </div>
+
+        <div id="reliabilityResults">
+
+            <h2>Route Reliability Results</h2>
+            <p>Total Flights: <span id="totalFlights">-</span></p>
+            <p>Landed Flights: <span id="landedFlights">-</span></p>
+            <p>Cancelled Flights: <span id="cancelledFlights">-</span></p>
+            <p>Average Departure Delay: <span id="departureDelay">-</span></p>
+            <p>Average Arrival Delay: <span id="arrivalDelay">-</span></p>
+            <p>On-Time Percentage: <span id="onTime">-</span></p>
+            <p>Cancellation Percentage: <span id="cancellation">-</span></p>
+
+        </div>
+
+        <script src="API Project - Route Reliability.js"></script>
+
+    </body>
+</html>
