@@ -1,0 +1,361 @@
+.PageFormat{text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:dimgray;
+    margin: 20px;
+    padding: 12px 16px;
+    clear: both;}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #5d7290;
+}
+
+nav li {
+    display: inline-block;
+    padding: 8px 16px;
+}
+
+nav li:first-child {
+    margin-right: auto;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav li:hover {
+    background-color: lightblue;
+}
+
+.HeaderFormat {
+    position: relative;
+    width: 100%;
+}
+
+.HeaderFormat img {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+    display: block;
+}
+
+.HeaderFormat h1 {
+    position: absolute;
+    top: 50px;
+    left: 40px;
+    color: black;
+    margin: 0;
+    font-size: 75px;
+    z-index: 2;
+    text-align: center;
+    left: 0;
+    width: 100%;
+}
+
+.container {
+    position: absolute;
+    top: 200px;
+    left: 40px;
+    right: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;   /* two equal boxes on top */
+    gap: 20px;
+    z-index: 2;
+}
+
+.container form {
+    margin: 0;
+}
+
+.Contact-Bar {
+    grid-column: 1 / -1;
+    justify-self: center;        
+    width: 500px;                  
+
+    background-color: #475569;
+    border: 4px ridge white;
+    border-radius: 12px;
+    padding: 12px 16px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;        
+    align-items: center;
+    text-align: center;
+}
+
+.Contact-Bar h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.Contact-Bar h3 {
+    margin: 4px 0 10px;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.Contact-Bar form {
+    margin: 0;
+    text-align: left;
+}
+
+.Contact-Bar input {
+    margin-bottom: 6px;
+}  
+
+
+.ButtonFormat {
+    appearance: none;
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 2px solid white;
+    border-radius: 0px;
+    box-sizing: border-box;
+    color: black;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    min-height: 125px;
+    padding: 20px;
+    text-align: center;
+    transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+}
+
+.ButtonTitle {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.ButtonDescription {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.ButtonFormat:hover {
+    background-color: rgba(135, 206, 250, 0.9);   
+    border-color: #1e90ff;
+    box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+    transform: translateY(-2px);
+}
+
+.ButtonFormat:active {
+    transform: translateY(0);
+}
+
+#form-background {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2px 5px;
+    align-items: start;      
+}
+
+#form-background label {
+    padding-top: 4px;
+}
+
+#form-background textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#form-background .submit-btn {
+    grid-column: 2;
+    justify-self: start;
+}
+
+#form-background {
+    display: block;                
+    margin: 60px auto 0;          
+    text-align: center;           
+}
+
+#form-background label {
+    padding-top: 0;
+}
+
+#form-background input[type="text"],
+#form-background input[type="date"] {
+    width: 220px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+#form-background textarea {
+    width: 450px;
+    height: 200px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    resize: vertical;
+}
+
+#form-background label[for="message"] {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+#form-background .submit-btn {
+    grid-column: auto;             
+    justify-self: auto;
+}
+
+.HeaderImage {
+    position: fixed;               
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;                  
+    pointer-events: none;          
+}
+
+.HeaderImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;             
+    display: block;
+}
+
+/* Flight Search Section */
+body {
+    background-color: rgb(44, 41, 71);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.FlightPage .Search-Bar {
+    background-color: #334155;
+    border: 2px solid #64748b;
+    border-radius: 12px;
+    max-width: 700px;
+    margin: 50px auto 25px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.FlightPage h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.FlightPage h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.FlightPage form {
+    text-align: center;
+}
+
+.FlightPage label {
+    display: inline-block;
+    margin: 10px 5px;
+}
+
+.FlightPage input {
+    padding: 9px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #94a3b8;
+    font-size: 15px;
+}
+
+.FlightPage .submit-btn {
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.FlightPage .submit-btn:hover {
+    background-color: #0284c7;
+}
+
+#flightResults {
+    max-width: 700px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+#flightResults > div {
+    background-color: #475569;
+    border: 2px solid #94a3b8;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px auto;
+    white-space: pre-line;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* Route Reliability Section */
+#reliabilityResults {
+    background-color: #334155;
+    border: 2px solid #64748b;
+    border-radius: 12px;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#reliabilityResults p {
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+.Search-Bar {
+    background-color: dimgray;
+    border: 3px ridge white;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 40px auto;
+    width: 80%;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+#reliability-form {
+    text-align: center;
+    margin: 20px auto;
+}
+
+#reliabilityResults {
+    background-color: dimgray;
+    border: 3px ridge white;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 30px auto;
+    width: 80%;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+#reliabilityResults p {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+.Search-Bar h2,
+.Search-Bar h3,
+#reliabilityResults h2 {
+    text-align: center;
+}
