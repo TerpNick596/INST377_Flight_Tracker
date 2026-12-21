@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FlightTrack Search Page</title>
+        <link rel="stylesheet" href="API Project CSS.css">
+    </head>
+
+    <body class="FlightPage">
+        <nav>
+            <ul>
+                <li><a><strong>FlightTrack</strong></a></li>
+                <li><a href="API Project - Page 1.html">Home</a></li>
+                <li><a href="API Project - Page 2.html">About</a></li>
+                <li><a href="API Project - Page 3.html">Flight Search</a></li>
+                <li><a href="API Project - Page 4.html">Route Finder</a></li>
+                <li><a href="API Project - Page 5.html">Help</a></li>
+            </ul>
+        </nav>
+
+     <div class="Search-Bar">
+        <h2>Search for a Flight</h2>
+        <h3>Enter your flight number below!</h3>
+
+        <form id="flight-form">
+            <label for="flightNumber">Flight Number:</label>
+            <input type="text" id="flightNumber" placeholder="Example: AA100" required>
+
+            <input type="submit" value="Search" class="submit-btn">
+        </form>
+
+        <div id="flightResults"></div>
+     </div>
+
+     <script src="flightSearch.js"></script>
+
+    </body>
+</html>
